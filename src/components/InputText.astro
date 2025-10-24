@@ -1,0 +1,26 @@
+---
+// Definimos las propiedades 
+// Que puede recibir el componetnte
+    interface Props {
+        etiqueta: string;
+     
+    }
+    //crear una variable
+    //para recibir la etiqueta
+    // Astro.props= Los valores desde control
+    const  etiqueta  = Astro.props.etiqueta;
+  
+---
+
+<!-----
+Etiqueta input:
+se utiliza para los siguientes controles:
+- campo de texto 
+- password
+- checrbox
+- radio button
+- boton de envio 
+ES ETIQUETA CERRADA
+--- -->
+<label>{ etiqueta }:</label>
+<input />
