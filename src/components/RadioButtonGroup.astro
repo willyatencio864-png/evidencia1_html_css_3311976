@@ -1,0 +1,36 @@
+---
+//div: etiqueta abierta (pueden tener elementos dentro y permite especificar propiedades de ubicacion)
+
+// Definimos las propiedades 
+// Que puede recibir el componetnte
+    interface Props {
+        etiqueta: string;
+     
+    }
+    //crear una variable
+    //para recibir la etiqueta
+    // Astro.props= Los valores desde control
+    const  etiqueta  = Astro.props.etiqueta;
+---
+<label>
+    {etiqueta}
+</label>
+<div>
+    <input 
+        type="radio"
+        id="radio1"
+        name="rbg"
+    />CC
+     <input 
+        type="radio"
+        id="radio2"
+        name="rbg"
+    />TI
+     <input 
+        type="radio"
+        id="radio3"
+        name="rbg"
+    />CE
+</div>
+
+
