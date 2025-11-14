@@ -1,3 +1,6 @@
+---
+import "./FormLayout.css";
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,23 +9,14 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>formulario de registro</h1>
-    <slot name="subtitulo" />
-    <slot name="caja-texto-nombre" />
-    <br/>
-    <br/>
-    <slot name="caja-texto-apellido"/>
-    <br/>
-    <br/>
-    <slot name="caja-texto-email" />
-    <br>
-    <br/>
-    <slot name="grupo-radio" />
-    <br/>
-    <br/>
-    <slot name="select-ciudades" />
-    <br/>
-    <br/>
-    <slot name="boton-envio" />
-</body>
+    <h1 class = "titulo">Formulario de registro</h1>
+    <div class="form">
+     <slot name="subtitulo" />
+     <slot name="caja-texto-nombre" />
+     <slot name="caja-texto-apellido"/>
+     <slot name="caja-texto-email" />
+     <slot name="grupo-radio" />
+     <slot name="select-ciudades" />
+     <slot name="boton-envio" />
+    </div>
 </html>

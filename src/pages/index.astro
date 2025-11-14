@@ -1,4 +1,5 @@
 ---
+import type { GetStaticPaths } from "astro";
 import ButtonSend from "../components/ButtonSend.astro";
 import InputText 
 from "../components/InputText.astro";
@@ -10,7 +11,7 @@ import FormLayout
 
 ---
 <FormLayout>
-<h2 slot="subtitulo">Ingrese Información </h2>
+<h2 class="subtitulo"slot="subtitulo">Ingrese Información </h2>
 <InputText 
    etiqueta="Nombre Completo"
    slot="caja-texto-nombre"
@@ -26,13 +27,20 @@ import FormLayout
 <RadioButtonGroup
   etiqueta="seleccione tipo de documento:"
   slot="grupo-radio" />
-<Select
-    etiqueta="Seleccione ciudad:"
-    slot="select-ciudades"
-/>
+
 <ButtonSend 
   etiqueta="Enviar"
   slot="boton-envio"
 
 />
 </FormLayout>
+<style>
+    .subtitulo{
+        font-weight: 300;
+        font-size: 25px;
+        color:black;
+        margin-left: 20px;
+        margin-top: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+</style>

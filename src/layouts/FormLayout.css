@@ -1,0 +1,17 @@
+ .form{
+    display: block;
+    background-color: lightgray;
+    width: 700px;
+    border: 2PX solid rgb(0, 0, 0);
+    margin: 20px auto;
+    border-radius: 15px;
+   }
+
+   .titulo{
+    background-color: beige;
+    text-align: center;
+    color: rgb(85, 85, 165);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 50px;
+    font-weight: 600;
+   }

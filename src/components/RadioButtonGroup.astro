@@ -12,33 +12,34 @@
     // Astro.props= Los valores desde control
     const  etiqueta  = Astro.props.etiqueta;
 ---
-<label>
-    {etiqueta}
-</label>
-<div>
+ <label>
+     {etiqueta}
+     </label>
+<div class ="rgb"> 
+     
     <div id="cedula">
-        <input 
+        <input class="radio-btn" 
         type="radio"
         id="radio1"
         name="rbg"
     /> 
-    <strong> CC </strong>
+     CC 
     </div>
     <div id="tarjeta">
-        <input 
+        <input class="radio-btn" 
         type="radio"
         id="radio2"
         name="rbg"
     />
-    <strong> TI </strong>
+      TI 
     </div>
     <div id="extranjera">
-         <input 
+         <input class="radio-btn" 
         type="radio"
         id="radio3"
         name="rbg"
     />
-    <strong> CE </strong>
+      CE 
     </div>
      
 </div>
@@ -47,23 +48,33 @@
     - se aplican a los elementos 
     - que tengan el atributo */
     input[type="radio"]{
-        background-color: blueviolet;
+        background-color: rgb(107, 96, 117);
     }
     #cedula{
-        background-color:rgb(0, 195, 255);
         /*display: 
         - determina como una etiqueta
          se comportara en cuanto a: 
          largo, anmcho y ubicación; */
-         display: inline;
-    }
-    #tarjeta{
-        background-color: rgb(0, 195, 255);
-        display: inline;
+         display: inline-block;
+        font-family: Arial, Helvetica, sans-serif;
+}
+    #tarjeta {
+        font-family: Arial, Helvetica, sans-serif;
+        
     }
     #extranjera{
-        background-color: rgb(0, 195, 255);
-        display: inline;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-top: 2px;
+        : ;
+    }
+    .rgb{
+        background-color: rgb(253, 253, 253);
+        border-color: rgb(74, 64, 161);
+        border-width: 1px;
+        border-style: solid;
+        border-radius: 3px;
+        margin:40px 0 10px 20px;
+        width: 90%;
     }
 </style>
 
